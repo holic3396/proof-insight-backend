@@ -29,7 +29,7 @@ async function verifyTurnstile(token, secretKey, remoteIp) {
 	formData.append("response", token);
 	formData.append("remoteip", remoteIp);
 
-	const response = await fetch("https://challenges.cloudflare.com/turnstile/v2/siteverify", {
+	const response = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
 		method: "POST",
 		body: formData,
 	});
